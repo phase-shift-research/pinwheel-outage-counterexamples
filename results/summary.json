@@ -1,0 +1,365 @@
+{
+  "python_version": "3.13.0",
+  "periodic_cycle_4666_D4_valid": true,
+  "impl_a_b_mismatches": 0,
+  "k3_range_3_9_D_2_8_both_pass": 434,
+  "k3_range_3_9_D_2_8_gap_count": 0,
+  "k3_gaps": [],
+  "k4_range_3_9_D_3_8_gap_count": 16,
+  "k4_by_D": {
+    "3": {
+      "tested_tuples": 210,
+      "both_pass": 46,
+      "online_fail_count": 0,
+      "online_fail_tuples": []
+    },
+    "4": {
+      "tested_tuples": 210,
+      "both_pass": 88,
+      "online_fail_count": 8,
+      "online_fail_tuples": [
+        [
+          4,
+          6,
+          6,
+          6
+        ],
+        [
+          4,
+          6,
+          6,
+          7
+        ],
+        [
+          4,
+          6,
+          6,
+          8
+        ],
+        [
+          4,
+          6,
+          6,
+          9
+        ],
+        [
+          4,
+          6,
+          7,
+          7
+        ],
+        [
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          5,
+          6,
+          6,
+          6
+        ]
+      ]
+    },
+    "5": {
+      "tested_tuples": 210,
+      "both_pass": 102,
+      "online_fail_count": 4,
+      "online_fail_tuples": [
+        [
+          3,
+          7,
+          9,
+          9
+        ],
+        [
+          4,
+          5,
+          7,
+          7
+        ],
+        [
+          4,
+          5,
+          7,
+          8
+        ],
+        [
+          4,
+          5,
+          7,
+          9
+        ]
+      ]
+    },
+    "6": {
+      "tested_tuples": 210,
+      "both_pass": 115,
+      "online_fail_count": 4,
+      "online_fail_tuples": [
+        [
+          4,
+          4,
+          7,
+          7
+        ],
+        [
+          4,
+          4,
+          7,
+          8
+        ],
+        [
+          4,
+          4,
+          7,
+          9
+        ],
+        [
+          4,
+          5,
+          6,
+          9
+        ]
+      ]
+    },
+    "7": {
+      "tested_tuples": 210,
+      "both_pass": 115,
+      "online_fail_count": 0,
+      "online_fail_tuples": []
+    },
+    "8": {
+      "tested_tuples": 210,
+      "both_pass": 115,
+      "online_fail_count": 0,
+      "online_fail_tuples": []
+    }
+  },
+  "k4_gaps_detail": [
+    {
+      "a": [
+        4,
+        6,
+        6,
+        6
+      ],
+      "D": 4,
+      "density": 0.75,
+      "states": 582,
+      "loss_depth": 8
+    },
+    {
+      "a": [
+        4,
+        6,
+        6,
+        7
+      ],
+      "D": 4,
+      "density": 0.7261904761904762,
+      "states": 698,
+      "loss_depth": 12
+    },
+    {
+      "a": [
+        4,
+        6,
+        6,
+        8
+      ],
+      "D": 4,
+      "density": 0.7083333333333333,
+      "states": 814,
+      "loss_depth": 14
+    },
+    {
+      "a": [
+        4,
+        6,
+        6,
+        9
+      ],
+      "D": 4,
+      "density": 0.6944444444444444,
+      "states": 930,
+      "loss_depth": 16
+    },
+    {
+      "a": [
+        4,
+        6,
+        7,
+        7
+      ],
+      "D": 4,
+      "density": 0.7023809523809523,
+      "states": 840,
+      "loss_depth": 16
+    },
+    {
+      "a": [
+        4,
+        6,
+        7,
+        8
+      ],
+      "D": 4,
+      "density": 0.6845238095238095,
+      "states": 982,
+      "loss_depth": 30
+    },
+    {
+      "a": [
+        4,
+        6,
+        7,
+        9
+      ],
+      "D": 4,
+      "density": 0.6706349206349206,
+      "states": 1124,
+      "loss_depth": 32
+    },
+    {
+      "a": [
+        5,
+        6,
+        6,
+        6
+      ],
+      "D": 4,
+      "density": 0.7,
+      "states": 750,
+      "loss_depth": 9
+    },
+    {
+      "a": [
+        3,
+        7,
+        9,
+        9
+      ],
+      "D": 5,
+      "density": 0.6984126984126984,
+      "states": 1626,
+      "loss_depth": 14
+    },
+    {
+      "a": [
+        4,
+        5,
+        7,
+        7
+      ],
+      "D": 5,
+      "density": 0.7357142857142858,
+      "states": 779,
+      "loss_depth": 22
+    },
+    {
+      "a": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "D": 5,
+      "density": 0.7178571428571429,
+      "states": 919,
+      "loss_depth": 26
+    },
+    {
+      "a": [
+        4,
+        5,
+        7,
+        9
+      ],
+      "D": 5,
+      "density": 0.7039682539682539,
+      "states": 1059,
+      "loss_depth": 27
+    },
+    {
+      "a": [
+        4,
+        4,
+        7,
+        7
+      ],
+      "D": 6,
+      "density": 0.7857142857142857,
+      "states": 688,
+      "loss_depth": 10
+    },
+    {
+      "a": [
+        4,
+        4,
+        7,
+        8
+      ],
+      "D": 6,
+      "density": 0.7678571428571428,
+      "states": 826,
+      "loss_depth": 13
+    },
+    {
+      "a": [
+        4,
+        4,
+        7,
+        9
+      ],
+      "D": 6,
+      "density": 0.753968253968254,
+      "states": 964,
+      "loss_depth": 14
+    },
+    {
+      "a": [
+        4,
+        5,
+        6,
+        9
+      ],
+      "D": 6,
+      "density": 0.7277777777777777,
+      "states": 997,
+      "loss_depth": 25
+    }
+  ],
+  "cert_4666_D4": {
+    "path": "results/cert_4666_D4.json",
+    "num_nodes": 189,
+    "init_loss_depth": 8,
+    "verifier_valid": true,
+    "verifier_msg": "VALID"
+  },
+  "negative_controls": {
+    "bad_cooldown_outage": {
+      "accepted": false,
+      "reason": "illegal_outage_cooldown"
+    },
+    "missing_player_move": {
+      "accepted": false,
+      "reason": "missing_surviving_move_0"
+    },
+    "bad_depth_nondecreasing": {
+      "accepted": false,
+      "reason": "depth_not_decreasing"
+    },
+    "forged_init_state": {
+      "accepted": false,
+      "reason": "bad_init_state"
+    }
+  }
+}

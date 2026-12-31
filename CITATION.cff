@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Code is licensed under MIT (LICENSE); text, tables, and certificate JSON files are licensed under CC BY 4.0 (LICENSE-DATA.txt)."
+title: "Periodic and Single-Outage Tests Do Not Guarantee Online Pinwheel Schedulability"
+authors:
+  - family-names: Sato
+    given-names: Kenji
+    affiliation: "phase-shift-research (independent)"
+version: 1.0.0
+date-released: 2026-12-31
+license:
+  - MIT
+  - CC-BY-4.0
